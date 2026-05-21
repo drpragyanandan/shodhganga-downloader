@@ -45,7 +45,7 @@ Shodhganga has two behaviours that break simple HTTP scrapers:
 | PDFs served with `Content-Disposition: inline` | `page.expect_download()` never fires | Use `context.request.get()` instead |
 | Server blocks cross-origin `fetch()` / XHR | JavaScript fetch from `about:blank` returns CORS error | `context.request` shares the browser cookie jar — no CORS |
 
-`context.request.get()` is Playwright's built-in HTTP client. It shares cookies and TLS sessions with the browser page (so the server sees one authenticated session) but returns raw bytes directly — no viewer, no CORS, no download dialog.
+`context.request.get()` is Playwright's built-in HTTP client. It shares cookies and TLS sessions with the browser page (so the server sees one authenticated session) but returns raw bytes directly — no viewer, no CORS, no download dialog
 
 ---
 
