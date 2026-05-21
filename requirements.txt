@@ -1,0 +1,9 @@
+# Runtime dependencies
+playwright>=1.40.0
+pypdf>=4.0.0
+tqdm>=4.66.0
+
+# Development / testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
+ruff>=0.4.0
